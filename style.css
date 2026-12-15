@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+#navbar {
+    padding: 20px 0;
+    box-shadow: 2px 3px 2px rgb(205, 191, 191);
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.nav-parent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-title {
+    color: white;
+    text-transform: uppercase;
+    font-family: sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+.link {
+    color: blue;
+    text-transform: uppercase;
+    font-family: sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.link1 {
+    color: red;
+}
+
+.icon i {
+    font-size: 25px;
+    color: white;
+}
+
+.section {
+    margin-top: 150px;
+    display: flex;
+    align-items: center;
+    gap: 150px;
+}
+
+.left img {
+    width: 200;
+    height: 250px;
+    border-radius: 50px;
+}
+
+.right i {
+    color: white;
+    font-size: 25px;
+}
+
+.right-title {
+    text-transform: capitalize;
+    font-family: sans-serif;
+    color: white;
+    font-size: 50px;
+    font-weight: 700;
+    margin-top: 10px;
+    width: 50%;
+}
+
+.right-text {
+    font-family: sans-serif;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 10px;
+
+}
+button{
+    padding: 10px 30px;
+    border-radius: 50px;
+    background-color: red;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+    margin-top: 20px;
+    border: none;
+
+}
+.box-parent{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 250px;
+    gap: 60px;
+    margin-bottom: 150px;
+}
+.box img{
+    width: 300px;
+    height: 200px;    
+}
+.box{
+    padding: 25px 25px;
+    border: 2px solid rgba(255, 255, 255, 0.567);
+    border-radius: 8px;
+}
